@@ -31,3 +31,14 @@ How you use the various types of assets available on the site depends on the too
 1. Select the hypernetwork from the `Hypernetwork` input field in settings
 1. Adjust the hypernetwork strength using the `Hypernetwork strength` range slider in settings
 1. Make awesome images!
+
+## [Cmdr2's Stable Diffusion UI v2](https://stable-diffusion-ui.github.io/)
+> 🙏 *Thanks [JeLuF](https://github.com/JeLuF) for providing these directions*
+
+### Fine-tuned Model Checkpoints (Dreambooth Models)
+1. Download the custom model in Checkpoint format (.ckpt)
+1. Place the model file inside the models\stable-diffusion directory of your installation directory (e.g. C:\stable-diffusion-ui\models\stable-diffusion)
+1. Reload the web page to update the model list
+1. Select the custom model from the Model list in the Image Settings section
+1. Use the trained keyword in a prompt (listed on the custom model's page)
+
