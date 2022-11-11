@@ -1,0 +1,9 @@
+Since the Stable Diffusion community is currently using `.ckpt` files as their primary way of sharing models, which happens to be an inherently dangerous way to share things do to the possibility of dangerous code being embedded inside the pickled model files, it's important to ensure that the files being shared are scanned and verified as safe. This scanning is something that is currently performed by services like HuggingFace.
+
+To keep things safe for Civitai users and other members of the community that have forked the service, we will create a service that can properly scan these files as well (also open-source, so keep an eye out for that). In the mean-time, files that have been verified as safe will receive an indicator on their Model page and a summary of their pickled contents, just like you'd see on HuggingFace.
+
+**Verified Model on Civitai**
+
+
+**Verified CKPT on HuggingFace**
+![HuggingFace Verified Example](https://user-images.githubusercontent.com/607609/201218382-578cb8db-b796-4f32-8c29-1cf1bec748d0.png)
