@@ -4,6 +4,10 @@ To keep things safe for Civitai users and other members of the community that ha
 
 **Verified Model on Civitai**
 
+![Civitai Example](https://user-images.githubusercontent.com/607609/201232040-1d863540-c509-419a-8ff9-a273537c929c.png)
+
+
 
 **Verified CKPT on HuggingFace**
+
 ![HuggingFace Verified Example](https://user-images.githubusercontent.com/607609/201218382-578cb8db-b796-4f32-8c29-1cf1bec748d0.png)
