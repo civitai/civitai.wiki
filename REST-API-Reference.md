@@ -57,52 +57,108 @@ curl https://civitai.com/api/v1/models?limit=3&type=TextualInversion
 This would yield the following response:
 ```json
 {
-   "items":[
-      {
-         "id":1028,
-         "name":"cancer_style",
-         "type":"TextualInversion",
-         "nsfw":false,
-         "modelVersions":[
-            {
-               "id":963,
-               "name":"learned embeds",
-               "createdAt":"2022-11-17T03:15:16.421Z",
-               "downloadUrl":"http://localhost:3000/api/download/models/963"
-            }
-         ]
-      },
-      {
-         "id":822,
-         "name":"sam-yang",
-         "type":"TextualInversion",
-         "nsfw":false,
-         "modelVersions":[
-            {
-               "id":838,
-               "name":"learned embeds",
-               "createdAt":"2022-11-17T03:01:29.261Z",
-               "downloadUrl":"http://localhost:3000/api/download/models/838"
-            }
-         ]
-      },
-      {
-         "id":932,
-         "name":"anime-background-style-v2",
-         "type":"TextualInversion",
-         "nsfw":false,
-         "modelVersions":[
-            {
-               "id":914,
-               "name":"learned embeds",
-               "createdAt":"2022-11-17T03:06:36.449Z",
-               "downloadUrl":"http://localhost:3000/api/download/models/914"
-            }
-         ]
-      }
-   ],
-   "metadata":{
-      "nextPage":"http://localhost:3000/api/v1/models?limit=3&types=TextualInversion&sort=Highest%20Rated&cursor=837"
-   }
+    "items": [
+        {
+            "id": 64,
+            "name": "Redshift Diffusion",
+            "type": "Checkpoint",
+            "nsfw": false,
+            "tags": [
+                "render",
+                "3d",
+                "style"
+            ],
+            "modelVersions": [
+                {
+                    "id": 73,
+                    "name": "v1",
+                    "createdAt": "2022-11-13T02:43:39.839Z",
+                    "trainedWords": [
+                        "redshift style"
+                    ],
+                    "downloadUrl": "https://civitai.com/api/download/models/73"
+                }
+            ]
+        },
+        {
+            "id": 23,
+            "name": "Arcane Diffusion",
+            "type": "Checkpoint",
+            "nsfw": false,
+            "tags": [
+                "style",
+                "Anime",
+                "Arcane",
+                "League of Legends ",
+                "nitrosocke"
+            ],
+            "modelVersions": [
+                {
+                    "id": 23,
+                    "name": "V1",
+                    "createdAt": "2022-11-04T19:41:24.643Z",
+                    "trainedWords": [
+                        "arcane style"
+                    ],
+                    "downloadUrl": "https://civitai.com/api/download/models/23"
+                },
+                {
+                    "id": 25,
+                    "name": "V3",
+                    "createdAt": "2022-11-04T19:45:47.336Z",
+                    "trainedWords": [
+                        "arcane style"
+                    ],
+                    "downloadUrl": "https://civitai.com/api/download/models/25"
+                },
+                {
+                    "id": 24,
+                    "name": "V2",
+                    "createdAt": "2022-11-04T19:42:47.336Z",
+                    "trainedWords": [
+                        "arcane style"
+                    ],
+                    "downloadUrl": "https://civitai.com/api/download/models/24"
+                }
+            ]
+        },
+        {
+            "id": 1087,
+            "name": "Inkpunk Diffusion",
+            "type": "Checkpoint",
+            "nsfw": false,
+            "tags": [
+                "style",
+                "illustration",
+                "Yoji Shinkawa",
+                "flcl",
+                "gorillaz",
+                "punk"
+            ],
+            "modelVersions": [
+                {
+                    "id": 1138,
+                    "name": "v2",
+                    "createdAt": "2022-11-28T20:32:37.237Z",
+                    "trainedWords": [
+                        "nvinkpunk"
+                    ],
+                    "downloadUrl": "https://civitai.com/api/download/models/1138"
+                },
+                {
+                    "id": 1087,
+                    "name": "v1",
+                    "createdAt": "2022-11-25T16:47:49.287Z",
+                    "trainedWords": [
+                        "nvinkpunk"
+                    ],
+                    "downloadUrl": "https://civitai.com/api/download/models/1087"
+                }
+            ]
+        }
+    ],
+    "metadata": {
+        "nextPage": "https://civitai.com/api/v1/models?limit=3&cursor=1070"
+    }
 }
 ```
