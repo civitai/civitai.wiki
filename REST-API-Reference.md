@@ -39,10 +39,12 @@ This article describes how to use the Civitai REST API. We are going to be descr
 | name | string | The name of the model |
 | type | enum `(Checkpoint, TextualInversion, Hypernetwork, AestheticGradient)` | The model type |
 | nsfw | boolean | Whether the model is NSFW or not |
+| tags| string[] | The tags associated with the model |
 | modelVersions.id | number | The identifier for the model version |
 | modelVersions.name | string | The name of the model version |
 | modelVersions.createdAt | Date | The date in which the version was created |
 | modelVersions.downloadUrl | string | The download url to get the model file for this specific version |
+| modelVersions.trainedWords | string[] | The words used to trigger the model |
 | metadata.nextPage | string | The url to get the next batch of models |
 
 **Note:** The download url uses a `content-disposition` header to set the filename correctly. Be sure to enable that header when fetching the download. For example, with `wget`:
