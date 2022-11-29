@@ -45,6 +45,11 @@ This article describes how to use the Civitai REST API. We are going to be descr
 | modelVersions.downloadUrl | string | The download url to get the model file for this specific version |
 | metadata.nextPage | string | The url to get the next batch of models |
 
+**Note:** The download url uses a `content-disposition` header to set the filename correctly. Be sure to enable that header when fetching the download. For example, with `wget`:
+```
+wget https://civitai.com/api/download/models/{modelId} --content-disposition
+```
+
 #### Example
 
 The following example shows a request to get the first 3 `Textual Inversion` models from our database:
