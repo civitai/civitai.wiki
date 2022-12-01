@@ -36,6 +36,7 @@ This article describes how to use the Civitai REST API. We are going to be descr
 | username | string | The username of the creator |
 | modelCount | number | The amount of models linked to this user |
 | link | string | Url to get all models from this user |
+| metadata.totalItems | string | The total number of items available |
 | metadata.currentPage | string | The the current page you are at |
 | metadata.pageSize | string | The the size of the batch |
 | metadata.totalPages | string | The total number of pages |
@@ -259,8 +260,8 @@ This would yield the following response:
 
 | Name | Type | Description |
 |---|---|---|
-| limit `(OPTIONAL)` | number | The number of results to be returned per page. This can be a number between 1 and 200. By default, each page will return 20 results |
-| page `(OPTIONAL)` | number | The page from which to start fetching models |
+| limit `(OPTIONAL)` | number | The number of results to be returned per page. This can be a number between 1 and 200. By default, each page will return 20 results. If set to 0, it'll return all the tags |
+| page `(OPTIONAL)` | number | The page from which to start fetching tags |
 | query `(OPTIONAL)` | string | Search query to filter tags by name |
 
 #### Response Fields
@@ -270,6 +271,7 @@ This would yield the following response:
 | name | string | The name of the tag |
 | modelCount | number | The amount of models linked to this tag |
 | link | string | Url to get all models from this tag |
+| metadata.totalItems | string | The total number of items available |
 | metadata.currentPage | string | The the current page you are at |
 | metadata.pageSize | string | The the size of the batch |
 | metadata.totalPages | string | The total number of pages |
