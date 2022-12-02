@@ -118,6 +118,11 @@ This would yield the following response:
 | modelVersions.createdAt | Date | The date in which the version was created |
 | modelVersions.downloadUrl | string | The download url to get the model file for this specific version |
 | modelVersions.trainedWords | string[] | The words used to trigger the model |
+| modelVersions.files.sizeKb | number | The size of the model file |
+| modelVersions.files.format | string | The format of the file ('pickle' or 'safetensor') |
+| modelVersions.files.pickleScanResult | string | Status of the pickle scan ('Pending', 'Success', 'Danger', 'Error') |
+| modelVersions.files.virusScanResult | string | Status of the virus scan ('Pending', 'Success', 'Danger', 'Error') |
+| modelVersions.files.scannedAt | Date \| null | The date in which the file was scanned |
 | modelVersions.images.url | string | The url for the image |
 | modelVersions.images.nsfw | string | Whether or not the image is NSFW (note: if the model is NSFW, treat all images on the model as NSFW) |
 | modelVersions.images.width | number | The original width of the image |
