@@ -111,11 +111,19 @@ This would yield the following response:
 | type | enum `(Checkpoint, TextualInversion, Hypernetwork, AestheticGradient)` | The model type |
 | nsfw | boolean | Whether the model is NSFW or not |
 | tags| string[] | The tags associated with the model |
+| creator.username | string | The name of the creator |
+| creator.image | string \| null | The url of the creators avatar |
 | modelVersions.id | number | The identifier for the model version |
 | modelVersions.name | string | The name of the model version |
 | modelVersions.createdAt | Date | The date in which the version was created |
 | modelVersions.downloadUrl | string | The download url to get the model file for this specific version |
 | modelVersions.trainedWords | string[] | The words used to trigger the model |
+| modelVersions.images.url | string | The url for the image |
+| modelVersions.images.nsfw | string | Whether or not the image is NSFW (note: if the model is NSFW, treat all images on the model as NSFW) |
+| modelVersions.images.width | number | The original width of the image |
+| modelVersions.images.height | number | The original height of the image |
+| modelVersions.images.hash | string | The [blurhash](https://blurha.sh/) of the image |
+| modelVersions.images.meta | object \| null | The generation params of the image |
 | metadata.totalItems | string | The total number of items available |
 | metadata.currentPage | string | The the current page you are at |
 | metadata.pageSize | string | The the size of the batch |
