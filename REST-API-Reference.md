@@ -47,8 +47,8 @@ This article describes how to use the Civitai REST API. We are going to be descr
 
 The following example shows a request to get the first 3 model tags from our database:
 ```sh
-curl https://civitai.com/api/v1/creators?limit=3
--H "Content-Type: application/json"
+curl https://civitai.com/api/v1/creators?limit=3 \
+-H "Content-Type: application/json" \
 -X GET
 ```
 
@@ -140,8 +140,8 @@ wget https://civitai.com/api/download/models/{modelId} --content-disposition
 
 The following example shows a request to get the first 3 `Textual Inversion` models from our database:
 ```sh
-curl https://civitai.com/api/v1/models?limit=3&type=TextualInversion
--H "Content-Type: application/json"
+curl https://civitai.com/api/v1/models?limit=3&type=TextualInversion \
+-H "Content-Type: application/json" \
 -X GET
 ```
 
@@ -290,8 +290,8 @@ This would yield the following response:
 
 The following example shows a request to get the first 3 model tags from our database:
 ```sh
-curl https://civitai.com/api/v1/tags?limit=3
--H "Content-Type: application/json"
+curl https://civitai.com/api/v1/tags?limit=3 \
+-H "Content-Type: application/json" \
 -X GET
 ```
 
