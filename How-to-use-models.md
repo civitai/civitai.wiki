@@ -42,3 +42,15 @@ How you use the various types of assets available on the site depends on the too
 1. Select the custom model from the Model list in the Image Settings section
 1. Use the trained keyword in a prompt (listed on the custom model's page)
 
+## [aiNodes](https://github.com/XmYx/ainodes-pyside/tree/main)
+> 🙏 *Thanks [osi1880vr](https://github.com/osi1880vr) for providing these directions*
+1. Open the model download widget, search for the models in the list from Civitai.
+1. Select the model you want as well as the config yaml which has to be used by that model.
+1. Wait until the progressbar shows 100%.
+1. Go back to the sampler widget where you choose the model from the list of installed models and press the dream button to render your prompt with the downloaded model.
+
+You can follow these directions to download checkpoints (ckpt, safetensors), hypernetworks, textual inversion or aesthetic gradients. (And soon VAEs). We also support V2 models, both V2 formats are welcome here.
+
+**For all those steps you never leave the UI**, just click buttons and you stay in your flow of creating art, not getting distracted with having to deal with your OS to move files or anything like that. It is as convenient as possible for now.
+
+We hope you have plenty of fun using our UI and the models which are provided to you by the nice people of Civitai.
