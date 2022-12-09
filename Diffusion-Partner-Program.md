@@ -2,6 +2,9 @@ To bring down the barrier of entry for people wanting to use models available on
 
 If you own or operate an image generation service and would be interested in becoming a Diffusion Partner, we invite you to take a moment to read this to understand how the program works and then if you're interested complete our partner request form.
 
+## What it looks like
+![Demo of the Run Now functionality](https://user-images.githubusercontent.com/607609/206595823-6c3c8512-7faf-4e48-9166-aaf9b257ec5b.png)
+
 ## How it works
 **Note**: Things in this industry are moving fast and this process is likely to change/improve.
 
