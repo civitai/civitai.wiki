@@ -33,4 +33,4 @@ As a "Limited Model" partner you can use this endpoint at any time to update whi
 ## Interested in joining?
 Awesome! We're excited to work with you. Please take a moment to complete the partner request form below:
 
-**[Partner Request Form]()** (should only take 5 minutes)
+**[Partner Request Form](https://forms.clickup.com/8459928/f/825mr-5768/VH7T2ZT9V3D9GT9ZXR)** (should only take 5 minutes)
