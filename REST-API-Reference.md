@@ -12,6 +12,9 @@ This article describes how to use the Civitai REST API. We are going to be descr
 ### Models
  - [GET /api/v1/models](#get-apiv1models)
 
+ ### Model Version
+ - [GET /api/v1/model-versions/:modelVersionId](#get-apiv1models-versionsmodelversionid)
+
 ### Tags
  - [GET /api/v1/tags](#get-apiv1tags)
 
@@ -138,7 +141,7 @@ This would yield the following response:
 
 **Note:** The download url uses a `content-disposition` header to set the filename correctly. Be sure to enable that header when fetching the download. For example, with `wget`:
 ```
-wget https://civitai.com/api/download/models/{modelId} --content-disposition
+wget https://civitai.com/api/download/models/{modelVersionId} --content-disposition
 ```
 
 #### Example
@@ -262,6 +265,97 @@ This would yield the following response:
   }
 }
 ```
+
+### GET /api/v1/models-versions/:modelVersionId
+
+#### Endpoint URL
+
+`https://civitai.com/api/v1/model-versions/:id`
+
+#### Response Fields
+
+| Name | Type | Description |
+|---|---|---|
+| id | number | The identifier for the model version |
+| name | string | The name of the model version |
+| model.name | string | The name of the model |
+| model.type | enum `(Checkpoint, TextualInversion, Hypernetwork, AestheticGradient)` | The model type |
+| model.nsfw | boolean | Whether the model is NSFW or not |
+| model.poi | boolean | Whether the model is of a person of interest or not |
+| modelId | number | The identifier for the model |
+| createdAt | Date | The date in which the version was created |
+| downloadUrl | string | The download url to get the model file for this specific version |
+| trainedWords | string[] | The words used to trigger the model |
+| files.sizeKb | number | The size of the model file |
+| files.format | string | The format of the file ('pickle' or 'safetensor') |
+| files.pickleScanResult | string | Status of the pickle scan ('Pending', 'Success', 'Danger', 'Error') |
+| files.virusScanResult | string | Status of the virus scan ('Pending', 'Success', 'Danger', 'Error') |
+| files.scannedAt | Date \| null | The date in which the file was scanned |
+| images.url | string | The url for the image |
+| images.nsfw | string | Whether or not the image is NSFW (note: if the model is NSFW, treat all images on the model as NSFW) |
+| images.width | number | The original width of the image |
+| images.height | number | The original height of the image |
+| images.hash | string | The [blurhash](https://blurha.sh/) of the image |
+| images.meta | object \| null | The generation params of the image |
+
+**Note:** The download url uses a `content-disposition` header to set the filename correctly. Be sure to enable that header when fetching the download. For example, with `wget`:
+```
+wget https://civitai.com/api/download/models/{modelVersionId} --content-disposition
+```
+
+#### Example
+
+The following example shows a request to get a model version from our database:
+```sh
+curl https://civitai.com/api/v1/modelVersions/1318 \
+-H "Content-Type: application/json" \
+-X GET
+```
+
+This would yield the following response:
+```json
+{
+  "id": 1318,
+  "name": "toad",
+  "createdAt": "2022-12-08T19:58:49.765Z",
+  "updatedAt": "2022-12-08T20:24:50.330Z",
+  "trainedWords": [
+    "ttdddd"
+  ],
+  "modelId": 1244,
+  "modelName": "froggy style",
+  "files": [
+    {
+      "sizeKB": 2546414.971679688,
+      "format": "PickleTensor",
+      "pickleScanResult": "Success",
+      "pickleScanMessage": "**Detected Pickle imports (3)**\n```\ncollections.OrderedDict\ntorch.HalfStorage\ntorch._utils._rebuild_tensor_v2\n```",
+      "virusScanResult": "Success",
+      "scannedAt": "2022-12-08T20:15:36.133Z"
+    }
+  ],
+  "images": [
+    {
+      "url": "https://imagecache.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/c6ed4a9d-ae75-463b-7762-da0455cc5700/width=450",
+      "nsfw": false,
+      "width": 832,
+      "height": 832,
+      "hash": "U8Civ__MTeSP?utJ9IDj?^Ek=}RQyEE1-Vr=",
+      "meta": null
+    },
+    {
+      "url": "https://imagecache.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/ed1af033-e944-49ae-5957-f516710f8c00/width=450",
+      "nsfw": false,
+      "width": 1024,
+      "height": 1024,
+      "hash": "UMECq1DkIoMy_LIVD+Rk-oRjMytRslWBoeoe",
+      "meta": null
+    }
+  ],
+  "downloadUrl": "https://civitai.com/api/download/models/1318"
+}
+```
+
 
 ### GET /api/v1/tags
 
