@@ -15,5 +15,4 @@ We hope you'll appreciate what we've put together and we look forward to hearing
 - [Briant Diehl](https://github.com/bkdiehl) - Full-stack dev
 - [Manuel Urenah](https://github.com/manuelurenah) - Full-stack dev
 - [Max Hulker](https://github.com/maxhulker) - Community manager
-- [David Fernandez](https://github.com/daveysam93) - Community manager
 - [Koen Bekkenutte](https://github.com/koenbeuk) - Dev-ops
