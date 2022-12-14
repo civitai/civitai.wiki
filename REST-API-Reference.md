@@ -111,6 +111,7 @@ This would yield the following response:
 |---|---|---|
 | id | number | The identifier for the model |
 | name | string | The name of the model |
+| description | string | The description of the model (HTML) |
 | type | enum `(Checkpoint, TextualInversion, Hypernetwork, AestheticGradient)` | The model type |
 | nsfw | boolean | Whether the model is NSFW or not |
 | tags| string[] | The tags associated with the model |
