@@ -1,5 +1,5 @@
 ## Our Infrastructure
-- **DB Server:** 1GB RAM, 1vCPU PostgresSQL server on Vultr
+- **DB Server:** Managed Postgres DB on Railway
 - **Model Scanning Server:** 1GB RAM, 1vCPU docker server on Vultr
 - **Storage:** Cloudflare R2
 - **CDN:** Cloudflare
