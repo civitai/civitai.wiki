@@ -12,6 +12,9 @@ This article describes how to use the Civitai REST API. We are going to be descr
 ### Models
  - [GET /api/v1/models](#get-apiv1models)
 
+### Models
+ - [GET /api/v1/models/:modelId](#get-apiv1models)
+
  ### Model Version
  - [GET /api/v1/model-versions/:modelVersionId](#get-apiv1models-versionsmodelversionid)
 
@@ -264,6 +267,131 @@ This would yield the following response:
     "totalPages": 323,
     "nextPage": "https://civitai.com/api/v1/models?limit=3&type=TextualInversion&page=2"
   }
+}
+```
+
+### GET /api/v1/models/:modelId
+
+#### Endpoint URL
+
+`https://civitai.com/api/v1/models/:modelId`
+
+#### Response Fields
+
+| Name | Type | Description |
+|---|---|---|
+| id | number | The identifier for the model |
+| name | string | The name of the model |
+| description | string | The description of the model (HTML) |
+| type | enum `(Checkpoint, TextualInversion, Hypernetwork, AestheticGradient)` | The model type |
+| nsfw | boolean | Whether the model is NSFW or not |
+| tags| string[] | The tags associated with the model |
+| creator.username | string | The name of the creator |
+| creator.image | string \| null | The url of the creators avatar |
+| modelVersions.id | number | The identifier for the model version |
+| modelVersions.name | string | The name of the model version |
+| modelVersions.createdAt | Date | The date in which the version was created |
+| modelVersions.downloadUrl | string | The download url to get the model file for this specific version |
+| modelVersions.trainedWords | string[] | The words used to trigger the model |
+| modelVersions.files.sizeKb | number | The size of the model file |
+| modelVersions.files.format | string | The format of the file ('pickle' or 'safetensor') |
+| modelVersions.files.pickleScanResult | string | Status of the pickle scan ('Pending', 'Success', 'Danger', 'Error') |
+| modelVersions.files.virusScanResult | string | Status of the virus scan ('Pending', 'Success', 'Danger', 'Error') |
+| modelVersions.files.scannedAt | Date \| null | The date in which the file was scanned |
+| modelVersions.images.url | string | The url for the image |
+| modelVersions.images.nsfw | string | Whether or not the image is NSFW (note: if the model is NSFW, treat all images on the model as NSFW) |
+| modelVersions.images.width | number | The original width of the image |
+| modelVersions.images.height | number | The original height of the image |
+| modelVersions.images.hash | string | The [blurhash](https://blurha.sh/) of the image |
+| modelVersions.images.meta | object \| null | The generation params of the image |
+
+**Note:** The download url uses a `content-disposition` header to set the filename correctly. Be sure to enable that header when fetching the download. For example, with `wget`:
+```
+wget https://civitai.com/api/download/models/{modelVersionId} --content-disposition
+```
+
+#### Example
+
+The following example shows a request to get the first 3 `Textual Inversion` models from our database:
+```sh
+curl https://civitai.com/api/v1/models/1102 \
+-H "Content-Type: application/json" \
+-X GET
+```
+
+This would yield the following response:
+```json
+{
+  "id": 1102,
+  "name": "SynthwavePunk",
+  "description": "<p>This is a 50/50 Merge of <a target=\"_blank\" rel=\"ugc\" href=\"https://civitai.com/models/1061\">Synthwave</a> and <a target=\"_blank\" rel=\"ugc\" href=\"https://civitai.com/models/1087\">InkPunk</a> you can use both of their keywords and use prompt weighting to balance between these two cool and complimentary styles.</p><p><strong>I'm on the search for V3!</strong> Check out these <a rel=\"ugc\" href=\"https://civitai.com/models/2856/synthpunk-search\">potential candidates</a> and let me know which you prefer and if either of them are good enough to be the latest version of this model.</p>",
+  "type": "Checkpoint",
+  "poi": false,
+  "nsfw": false,
+  "allowNoCredit": true,
+  "allowCommercialUse": "Sell",
+  "allowDerivatives": true,
+  "allowDifferentLicense": true,
+  "creator": {
+    "username": "justmaier",
+    "image": "https://cdn.discordapp.com/avatars/303445765865603073/a_42042dcc2eb7bdd70faeb2270b07e6d9.jpg"
+  },
+  "tags": [
+    "style",
+    "punk",
+    "synthwave",
+    "merge"
+  ],
+  "modelVersions": [
+    {
+      "id": 1144,
+      "name": "V2",
+      "createdAt": "2022-11-30T01:14:36.498Z",
+      "updatedAt": "2022-12-23T22:36:26.197Z",
+      "trainedWords": [
+        "snthwve style",
+        "nvinkpunk"
+      ],
+      "baseModel": "SD 1.5",
+      "files": [
+        {
+          "name": "synthwavepunk_v2.ckpt",
+          "id": 196,
+          "sizeKB": 2082690.173828125,
+          "type": "Model",
+          "format": "PickleTensor",
+          "pickleScanResult": "Success",
+          "pickleScanMessage": "No Pickle imports",
+          "virusScanResult": "Success",
+          "scannedAt": "2022-12-07T10:52:53.433Z",
+          "hashes": {
+            
+          },
+          "downloadUrl": "http://localhost:3000/api/download/models/1144"
+        }
+      ],
+      "images": [
+        {
+          "url": "https://imagecache.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/3cabeab1-a1c9-4a02-ac76-3a9ed69a1700/width=450",
+          "nsfw": false,
+          "width": 512,
+          "height": 704,
+          "hash": "UGH,Y~2o0Y=@5O||S=ENA7vy4.JC9#B-=|rx",
+          "meta": {
+            "Size": "512x704",
+            "seed": 785137026,
+            "steps": 30,
+            "prompt": "snthwve style nvinkpunk drunken beautiful woman as delirium from sandman, (hallucinating colorful soap bubbles), by jeremy mann, by sandra chevrier, by dave mckean and richard avedon and maciej kuciara, punk rock, tank girl, high detailed, 8k",
+            "sampler": "Euler a",
+            "cfgScale": 7,
+            "Model hash": "27ea8c02",
+            "negativePrompt": "cartoon, 3d, ((disfigured)), ((bad art)), ((deformed)), ((poorly drawn)), ((extra limbs)), ((close up)), ((b&w)), weird colors, blurry"
+          }
+        }
+      ],
+      "downloadUrl": "http://localhost:3000/api/download/models/1144"
+    }
+  ]
 }
 ```
 
