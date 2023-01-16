@@ -12,10 +12,10 @@ This article describes how to use the Civitai REST API. We are going to be descr
 ### Models
  - [GET /api/v1/models](#get-apiv1models)
 
-### Models
- - [GET /api/v1/models/:modelId](#get-apiv1models)
+### Model
+ - [GET /api/v1/models/:modelId](#get-apiv1modelsmodelid)
 
- ### Model Version
+### Model Version
  - [GET /api/v1/model-versions/:modelVersionId](#get-apiv1models-versionsmodelversionid)
 
 ### Tags
