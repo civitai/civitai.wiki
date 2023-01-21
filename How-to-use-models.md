@@ -32,6 +32,18 @@ How you use the various types of assets available on the site depends on the too
 1. Adjust the hypernetwork strength using the `Hypernetwork strength` range slider in settings
 1. Make awesome images!
 
+### LoRA
+0. Ensure that you've installed the [Additional Networks extension](https://github.com/kohya-ss/sd-webui-additional-networks), you can do this from the extensions tab. After installing you will need to restart AUTOMATIC1111.
+1. Download the LoRA
+1. Place the file inside the `extensions/sd-webui-additional-networks/models/lora` folder
+1. On the `txt2img` or `img2img` tab, dropdown the `Additional Networks` area at the bottom of the page
+1. Check enable
+1. Set `Model 1` to the LoRA model you downloaded
+1. Set `Weight 1` to a `0.85` a good starting value and adjust as needed
+1. Make awesome images!
+
+**Note:** You can use a LoRA with any model, but usually they are trained on a specific model and will perform best on that model or a derivative of that model.
+
 ## [Cmdr2's Stable Diffusion UI v2](https://stable-diffusion-ui.github.io/)
 > 🙏 *Thanks [JeLuF](https://github.com/JeLuF) for providing these directions*
 
