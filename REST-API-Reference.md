@@ -17,6 +17,7 @@ This article describes how to use the Civitai REST API. We are going to be descr
 
 ### Model Version
  - [GET /api/v1/model-versions/:modelVersionId](#get-apiv1models-versionsmodelversionid)
+ - [GET /api/v1/model-versions/by-hash/:hash](#get-apiv1models-versionsmodelversionid)
 
 ### Tags
  - [GET /api/v1/tags](#get-apiv1tags)
@@ -367,7 +368,7 @@ This would yield the following response:
           "virusScanResult": "Success",
           "scannedAt": "2022-12-07T10:52:53.433Z",
           "hashes": {
-            
+
           },
           "downloadUrl": "http://localhost:3000/api/download/models/1144"
         }
@@ -488,6 +489,18 @@ This would yield the following response:
 }
 ```
 
+### GET /api/v1/models-versions/by-hash/:hash
+
+#### Endpoint URL
+
+`https://civitai.com/api/v1/model-versions/by-hash/:hash`
+
+#### Response Fields
+
+[Same as standard model-versions endpoint](#response-fields-3)
+
+**Note:** We support the following hash algorithms: AutoV1, AutoV2, SHA256, CRC32, and Blake3
+**Note 2:** We are still in the process of hashing older files, so these results are incomplete
 
 ### GET /api/v1/tags
 
