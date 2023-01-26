@@ -33,6 +33,14 @@ How you use the various types of assets available on the site depends on the too
 1. Make awesome images!
 
 ### LoRA
+1. Download the LoRA
+1. Place the file inside the `models/lora` folder
+1. Click on the `show extra networks` button under the `Generate` button (purple icon)
+1. Go to the `Lora` tab and refresh if needed
+1. Click on the one you want to apply, it will be added in the prompt
+1. **Make sure to adjust the weight**, by default it's `:1` which is usually to high 
+
+#### Old UI (Versions Prior to Jan 20th)
 0. Ensure that you've installed the [Additional Networks extension](https://github.com/kohya-ss/sd-webui-additional-networks), you can do this from the extensions tab. After installing you will need to restart AUTOMATIC1111.
 1. Download the LoRA
 1. Place the file inside the `extensions/sd-webui-additional-networks/models/lora` folder
