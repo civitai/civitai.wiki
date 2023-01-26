@@ -500,6 +500,7 @@ This would yield the following response:
 [Same as standard model-versions endpoint](#response-fields-3)
 
 **Note:** We support the following hash algorithms: AutoV1, AutoV2, SHA256, CRC32, and Blake3
+
 **Note 2:** We are still in the process of hashing older files, so these results are incomplete
 
 ### GET /api/v1/tags
