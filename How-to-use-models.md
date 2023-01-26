@@ -33,6 +33,7 @@ How you use the various types of assets available on the site depends on the too
 1. Make awesome images!
 
 ### LoRA
+[Video Guide by Lykon](https://www.youtube.com/watch?v=-bMeyXOZwN0)
 1. Download the LoRA
 1. Place the file inside the `models/lora` folder
 1. Click on the `show extra networks` button under the `Generate` button (purple icon)
