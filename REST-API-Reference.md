@@ -122,6 +122,7 @@ This would yield the following response:
 | creator.image | string \| null | The url of the creators avatar |
 | modelVersions.id | number | The identifier for the model version |
 | modelVersions.name | string | The name of the model version |
+| modelVersions.description| string | The description of the model version (usually a changelog) |
 | modelVersions.createdAt | Date | The date in which the version was created |
 | modelVersions.downloadUrl | string | The download url to get the model file for this specific version |
 | modelVersions.trainedWords | string[] | The words used to trigger the model |
@@ -290,6 +291,7 @@ This would yield the following response:
 | creator.image | string \| null | The url of the creators avatar |
 | modelVersions.id | number | The identifier for the model version |
 | modelVersions.name | string | The name of the model version |
+| modelVersions.description| string | The description of the model version (usually a changelog) |
 | modelVersions.createdAt | Date | The date in which the version was created |
 | modelVersions.downloadUrl | string | The download url to get the model file for this specific version |
 | modelVersions.trainedWords | string[] | The words used to trigger the model |
@@ -407,6 +409,7 @@ This would yield the following response:
 |---|---|---|
 | id | number | The identifier for the model version |
 | name | string | The name of the model version |
+| description| string | The description of the model version (usually a changelog) |
 | model.name | string | The name of the model |
 | model.type | enum `(Checkpoint, TextualInversion, Hypernetwork, AestheticGradient)` | The model type |
 | model.nsfw | boolean | Whether the model is NSFW or not |
