@@ -17,7 +17,7 @@ This article describes how to use the Civitai REST API. We are going to be descr
 
 ### Model Version
  - [GET /api/v1/model-versions/:modelVersionId](#get-apiv1models-versionsmodelversionid)
- - [GET /api/v1/model-versions/by-hash/:hash](#get-apiv1models-versionsmodelversionid)
+ - [GET /api/v1/model-versions/by-hash/:hash](#get-apiv1models-versionsby-hashhash)
 
 ### Tags
  - [GET /api/v1/tags](#get-apiv1tags)
