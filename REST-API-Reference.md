@@ -108,6 +108,8 @@ This would yield the following response:
 | sort `(OPTIONAL)` | enum `(Highest Rated, Most Downloaded, Newest)` | The order in which you wish to sort the results |
 | period `(OPTIONAL)`| enum `(AllTime, Year, Month, Week, Day)` | The time frame in which the models will be sorted |
 | rating `(OPTIONAL)` | number | The rating you wish to filter the models with. If none is specified, it will return models with any rating |
+| favorites `(OPTIONAL)` `(AUTHED)` | boolean | Filter to favorites of the authenticated user (this requires an API token or session cookie) |
+| hidden `(OPTIONAL)` `(AUTHED)` | boolean | Filter to hidden models of the authenticated user (this requires an API token or session cookie) |
 
 #### Response Fields
 
