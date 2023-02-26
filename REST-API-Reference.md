@@ -110,6 +110,7 @@ This would yield the following response:
 | rating `(OPTIONAL)` | number | The rating you wish to filter the models with. If none is specified, it will return models with any rating |
 | favorites `(OPTIONAL)` `(AUTHED)` | boolean | Filter to favorites of the authenticated user (this requires an API token or session cookie) |
 | hidden `(OPTIONAL)` `(AUTHED)` | boolean | Filter to hidden models of the authenticated user (this requires an API token or session cookie) |
+| primaryFileOnly `(OPTIONAL)` | boolean | Only include the primary file for each model (This will use your preferred format options if you use an API token or session cookie) |
 
 #### Response Fields
 
@@ -134,6 +135,7 @@ This would yield the following response:
 | modelVersions.files.pickleScanResult | string | Status of the pickle scan ('Pending', 'Success', 'Danger', 'Error') |
 | modelVersions.files.virusScanResult | string | Status of the virus scan ('Pending', 'Success', 'Danger', 'Error') |
 | modelVersions.files.scannedAt | Date \| null | The date in which the file was scanned |
+| modelVersions.files.primary | boolean \| undefined | If the file is the primary file for the model version |
 | modelVersions.images.url | string | The url for the image |
 | modelVersions.images.nsfw | string | Whether or not the image is NSFW (note: if the model is NSFW, treat all images on the model as NSFW) |
 | modelVersions.images.width | number | The original width of the image |
