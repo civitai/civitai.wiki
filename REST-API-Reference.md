@@ -104,7 +104,7 @@ This would yield the following response:
 | query `(OPTIONAL)` | string | Search query to filter models by name |
 | tag `(OPTIONAL)` | string | Search query to filter models by tag |
 | username `(OPTIONAL)` | string | Search query to filter models by user |
-| types `(OPTIONAL)` | enum `(Checkpoint, TextualInversion, Hypernetwork, AestheticGradient)` | The type of model you want to filter with. If none is specified, it will return all types |
+| types `(OPTIONAL)` | enum `(Checkpoint, Textual Inversion, Hypernetwork, Aesthetic Gradient, LORA, Controlnet, Poses)` | The type of model you want to filter with. If none is specified, it will return all types |
 | sort `(OPTIONAL)` | enum `(Highest Rated, Most Downloaded, Newest)` | The order in which you wish to sort the results |
 | period `(OPTIONAL)`| enum `(AllTime, Year, Month, Week, Day)` | The time frame in which the models will be sorted |
 | rating `(OPTIONAL)` | number | The rating you wish to filter the models with. If none is specified, it will return models with any rating |
@@ -119,7 +119,7 @@ This would yield the following response:
 | id | number | The identifier for the model |
 | name | string | The name of the model |
 | description | string | The description of the model (HTML) |
-| type | enum `(Checkpoint, TextualInversion, Hypernetwork, AestheticGradient)` | The model type |
+| type | enum `(Checkpoint, Textual Inversion, Hypernetwork, Aesthetic Gradient, LORA, Controlnet, Poses)` | The model type |
 | nsfw | boolean | Whether the model is NSFW or not |
 | tags| string[] | The tags associated with the model |
 | creator.username | string | The name of the creator |
@@ -158,7 +158,7 @@ wget https://civitai.com/api/download/models/{modelVersionId} --content-disposit
 
 The following example shows a request to get the first 3 `Textual Inversion` models from our database:
 ```sh
-curl https://civitai.com/api/v1/models?limit=3&type=TextualInversion \
+curl https://civitai.com/api/v1/models?limit=3&type=Textual Inversion \
 -H "Content-Type: application/json" \
 -X GET
 ```
@@ -271,7 +271,7 @@ This would yield the following response:
     "currentPage": 1,
     "pageSize": 3,
     "totalPages": 323,
-    "nextPage": "https://civitai.com/api/v1/models?limit=3&type=TextualInversion&page=2"
+    "nextPage": "https://civitai.com/api/v1/models?limit=3&type=Textual Inversion&page=2"
   }
 }
 ```
@@ -289,7 +289,7 @@ This would yield the following response:
 | id | number | The identifier for the model |
 | name | string | The name of the model |
 | description | string | The description of the model (HTML) |
-| type | enum `(Checkpoint, TextualInversion, Hypernetwork, AestheticGradient)` | The model type |
+| type | enum `(Checkpoint, Textual Inversion, Hypernetwork, Aesthetic Gradient, LORA, Controlnet, Poses)` | The model type |
 | nsfw | boolean | Whether the model is NSFW or not |
 | tags| string[] | The tags associated with the model |
 | creator.username | string | The name of the creator |
@@ -416,7 +416,7 @@ This would yield the following response:
 | name | string | The name of the model version |
 | description| string | The description of the model version (usually a changelog) |
 | model.name | string | The name of the model |
-| model.type | enum `(Checkpoint, TextualInversion, Hypernetwork, AestheticGradient)` | The model type |
+| model.type | enum `(Checkpoint, Textual Inversion, Hypernetwork, Aesthetic Gradient, LORA, Controlnet, Poses)` | The model type |
 | model.nsfw | boolean | Whether the model is NSFW or not |
 | model.poi | boolean | Whether the model is of a person of interest or not |
 | modelId | number | The identifier for the model |
