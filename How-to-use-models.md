@@ -39,7 +39,7 @@ How you use the various types of assets available on the site depends on the too
 1. Click on the `show extra networks` button under the `Generate` button (purple icon)
 1. Go to the `Lora` tab and refresh if needed
 1. Click on the one you want to apply, it will be added in the prompt
-1. **Make sure to adjust the weight**, by default it's `:1` which is usually to high 
+1. **Make sure to adjust the weight**, by default it's `:1` which is usually to high
 
 #### Old UI (Versions Prior to Jan 20th)
 0. Ensure that you've installed the [Additional Networks extension](https://github.com/kohya-ss/sd-webui-additional-networks), you can do this from the extensions tab. After installing you will need to restart AUTOMATIC1111.
@@ -52,6 +52,16 @@ How you use the various types of assets available on the site depends on the too
 1. Make awesome images!
 
 **Note:** You can use a LoRA with any model, but usually they are trained on a specific model and will perform best on that model or a derivative of that model.
+
+### LoCon
+
+0. Ensure that you've installed the [LoCon Extension](https://github.com/KohakuBlueleaf/a1111-sd-webui-locon)
+1. Download the LoCon
+1. Place the file inside the `models/lora` folder
+1. Click on the `show extra networks` button under the `Generate` button (purple icon)
+1. Go to the `Lora` tab and refresh if needed
+1. Click on the one you want to apply, it will be added in the prompt
+1. **Make sure to adjust the weight**, by default it's `:1` which is usually to high
 
 ## [Cmdr2's Stable Diffusion UI v2](https://stable-diffusion-ui.github.io/)
 > 🙏 *Thanks [JeLuF](https://github.com/JeLuF) for providing these directions*
