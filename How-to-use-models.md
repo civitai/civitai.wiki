@@ -63,6 +63,13 @@ How you use the various types of assets available on the site depends on the too
 1. Click on the one you want to apply, it will be added in the prompt
 1. **Make sure to adjust the weight**, by default it's `:1` which is usually to high
 
+### Wildcards
+
+0. Ensure that you've installed the [Wildcard Extension](https://github.com/AUTOMATIC1111/stable-diffusion-webui-wildcards)
+1. Download the Wildcards archive
+1. Extract the archive into `extensions/stable-diffusion-webui-wildcards/wildcards`
+1. Use one or many of the wildcard words in your prompt to trigger the word replacement on generation (ex. `__hair-style__`)
+
 ## [Cmdr2's Stable Diffusion UI v2](https://stable-diffusion-ui.github.io/)
 > 🙏 *Thanks [JeLuF](https://github.com/JeLuF) for providing these directions*
 
