@@ -7,4 +7,4 @@ Although Stable Diffusion makes art seem like a science, the slightest change in
 1. Textual Inversions (embeddings) were used that you may not have installed or may have named differently
 
 ### What can I do about it?
-Right now, nothing. We recommend instead of trying to replicate an image exactly, consider an image a starting point for your own journey into what's possible.
+Right now, nothing. We recommend instead of trying to replicate an image exactly, **consider an image a starting point for your own journey into what's possible.**
