@@ -111,6 +111,10 @@ This would yield the following response:
 | favorites `(OPTIONAL)` `(AUTHED)` | boolean | Filter to favorites of the authenticated user (this requires an API token or session cookie) |
 | hidden `(OPTIONAL)` `(AUTHED)` | boolean | Filter to hidden models of the authenticated user (this requires an API token or session cookie) |
 | primaryFileOnly `(OPTIONAL)` | boolean | Only include the primary file for each model (This will use your preferred format options if you use an API token or session cookie) |
+| allowNoCredit `(OPTIONAL)` | boolean | Filter to models that require or don't require crediting the creator |
+| allowDerivatives `(OPTIONAL)` | boolean | Filter to models that allow or don't allow creating derivatives |
+| allowDifferentLicenses `(OPTIONAL)` | boolean | Filter to models that allow or don't allow derivatives to have a different license |
+| allowCommercialUse `(OPTIONAL)` | enum `(None, Image, Rent, Sell)` | Filter to models based on their commercial permissions |
 
 #### Response Fields
 
