@@ -107,6 +107,7 @@ This would yield the following response:
 | modelId `(OPTIONAL)` | number | The ID of a model to get images from (model gallery) |
 | modelVersionId `(OPTIONAL)` | number | The ID of a model version to get images from (model gallery filtered to version) |
 | username `(OPTIONAL)` | string | Filter to images from a specific user |
+| nsfw `(OPTIONAL)` | boolean | Filter to images that contain mature content flags or not (undefined returns both) |
 | sort `(OPTIONAL)` | enum `(Most Reactions, Most Comments, Newest)` | The order in which you wish to sort the results |
 | period `(OPTIONAL)`| enum `(AllTime, Year, Month, Week, Day)` | The time frame in which the images will be sorted |
 | page `(OPTIONAL)` | number | The page from which to start fetching creators |
@@ -139,9 +140,9 @@ This would yield the following response:
 
 #### Example
 
-The following example shows a request to get the first 3 model tags from our database:
+The following example shows a request to get the first image:
 ```sh
-curl https://civitai.com/api/v1/creators?limit=3 \
+curl https://civitai.com/api/v1/images?limit=1 \
 -H "Content-Type: application/json" \
 -X GET
 ```
@@ -151,27 +152,45 @@ This would yield the following response:
 {
   "items": [
     {
-      "username": "Civitai",
-      "modelCount": 848,
-      "link": "https://civitai.com/api/v1/models?username=Civitai"
-    },
-    {
-      "username": "JustMaier",
-      "modelCount": 8,
-      "link": "https://civitai.com/api/v1/models?username=JustMaier"
-    },
-    {
-      "username": "maxhulker",
-      "modelCount": 2,
-      "link": "https://civitai.com/api/v1/models?username=maxhulker"
+      "id": 469632,
+      "url": "https://imagecache.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/cc5caabb-e05f-4976-ff3c-7058598c4e00/width=1024/cc5caabb-e05f-4976-ff3c-7058598c4e00.jpeg",
+      "hash": "UKHU@6H?_ND*_3M{t84o^+%MD%xuXSxasAt7",
+      "width": 1024,
+      "height": 1536,
+      "nsfw": false,
+      "createdAt": "2023-04-11T15:33:12.500Z",
+      "postId": 138779,
+      "stats": {
+        "cryCount": 0,
+        "laughCount": 0,
+        "likeCount": 0,
+        "dislikeCount": 0,
+        "heartCount": 0,
+        "commentCount": 0
+      },
+      "meta": {
+        "Size": "512x768",
+        "seed": 234871805,
+        "Model": "Meina",
+        "steps": 35,
+        "prompt": "<lora:setsunaTokage_v10:0.6>, green hair, long hair, standing, (ribbed dress), zettai ryouiki, choker, (black eyes), looking at viewer, adjusting hair, hand in own hair, street, grin, sharp teeth, high ponytail, [Style of boku no hero academia]",
+        "sampler": "DPM++ SDE Karras",
+        "cfgScale": 7,
+        "Clip skip": "2",
+        "Hires upscale": "2",
+        "Hires upscaler": "4x-AnimeSharp",
+        "negativePrompt": "(worst quality, low quality, extra digits:1.3), easynegative,",
+        "Denoising strength": "0.4"
+      },
+      "username": "Cooler_Rider"
     }
   ],
   "metadata": {
-    "totalItems": 46,
+    "totalItems": 181278,
     "currentPage": 1,
-    "pageSize": 3,
-    "totalPages": 16,
-    "nextPage": "https://civitai.com/api/v1/creators?limit=3&page=2"
+    "pageSize": 1,
+    "totalPages": 181278,
+    "nextPage": "http://civitai.com/api/v1/images?limit=1&sort=Newest&nsfw=false&page=2"
   }
 }
 ```
