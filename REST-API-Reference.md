@@ -9,6 +9,9 @@ This article describes how to use the Civitai REST API. We are going to be descr
 ### Creators
  - [GET /api/v1/creators](#get-apiv1creators)
 
+### Images
+- [GET /api/v1/images](#get-apiv1images)
+
 ### Models
  - [GET /api/v1/models](#get-apiv1models)
 
@@ -43,6 +46,90 @@ This article describes how to use the Civitai REST API. We are going to be descr
 | username | string | The username of the creator |
 | modelCount | number | The amount of models linked to this user |
 | link | string | Url to get all models from this user |
+| metadata.totalItems | string | The total number of items available |
+| metadata.currentPage | string | The the current page you are at |
+| metadata.pageSize | string | The the size of the batch |
+| metadata.totalPages | string | The total number of pages |
+| metadata.nextPage | string | The url to get the next batch of items |
+| metadata.prevPage | string | The url to get the previous batch of items |
+
+#### Example
+
+The following example shows a request to get the first 3 model tags from our database:
+```sh
+curl https://civitai.com/api/v1/creators?limit=3 \
+-H "Content-Type: application/json" \
+-X GET
+```
+
+This would yield the following response:
+```json
+{
+  "items": [
+    {
+      "username": "Civitai",
+      "modelCount": 848,
+      "link": "https://civitai.com/api/v1/models?username=Civitai"
+    },
+    {
+      "username": "JustMaier",
+      "modelCount": 8,
+      "link": "https://civitai.com/api/v1/models?username=JustMaier"
+    },
+    {
+      "username": "maxhulker",
+      "modelCount": 2,
+      "link": "https://civitai.com/api/v1/models?username=maxhulker"
+    }
+  ],
+  "metadata": {
+    "totalItems": 46,
+    "currentPage": 1,
+    "pageSize": 3,
+    "totalPages": 16,
+    "nextPage": "https://civitai.com/api/v1/creators?limit=3&page=2"
+  }
+}
+```
+
+### GET /api/v1/images
+
+#### Endpoint URL
+
+`https://civitai.com/api/v1/images`
+
+#### Query Parameters
+
+| Name | Type | Description |
+|---|---|---|
+| limit `(OPTIONAL)` | number | The number of results to be returned per page. This can be a number between 0 and 200. By default, each page will return 100 results. |
+| postId `(OPTIONAL)` | number | The ID of a post to get images from |
+| modelId `(OPTIONAL)` | number | The ID of a model to get images from (model gallery) |
+| modelVersionId `(OPTIONAL)` | number | The ID of a model version to get images from (model gallery filtered to version) |
+| username `(OPTIONAL)` | string | Filter to images from a specific user |
+| sort `(OPTIONAL)` | enum `(Most Reactions, Most Comments, Newest)` | The order in which you wish to sort the results |
+| period `(OPTIONAL)`| enum `(AllTime, Year, Month, Week, Day)` | The time frame in which the images will be sorted |
+| page `(OPTIONAL)` | number | The page from which to start fetching creators |
+
+#### Response Fields
+
+| Name | Type | Description |
+|---|---|---|
+| id | number | The id of the image |
+| url | string | The url of the image at it's source resolution |
+| hash | string | The blurhash of the image |
+| width | number | The width of the image |
+| height | number | The height of the image |
+| nsfw | boolean | If the image has any mature content labels |
+| createdAt | date | The date the image was posted |
+| postId | number | The ID of the post the image belongs to |
+| stats.cryCount | number | The number of cry reactions |
+| stats.laughCount | number | The number of laugh reactions |
+| stats.likeCount | number | The number of like reactions |
+| stats.heartCount | number | The number of heart reactions |
+| stats.commentCount | number | The number of comment reactions |
+| meta | object | The generation parameters parsed or input for the image |
+| username | string | The username of the creator |
 | metadata.totalItems | string | The total number of items available |
 | metadata.currentPage | string | The the current page you are at |
 | metadata.pageSize | string | The the size of the batch |
