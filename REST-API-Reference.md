@@ -148,52 +148,56 @@ curl https://civitai.com/api/v1/images?limit=1 \
 ```
 
 This would yield the following response:
-```json
-{
-  "items": [
-    {
-      "id": 469632,
-      "url": "https://imagecache.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/cc5caabb-e05f-4976-ff3c-7058598c4e00/width=1024/cc5caabb-e05f-4976-ff3c-7058598c4e00.jpeg",
-      "hash": "UKHU@6H?_ND*_3M{t84o^+%MD%xuXSxasAt7",
-      "width": 1024,
-      "height": 1536,
-      "nsfw": false,
-      "createdAt": "2023-04-11T15:33:12.500Z",
-      "postId": 138779,
-      "stats": {
-        "cryCount": 0,
-        "laughCount": 0,
-        "likeCount": 0,
-        "dislikeCount": 0,
-        "heartCount": 0,
-        "commentCount": 0
-      },
-      "meta": {
-        "Size": "512x768",
-        "seed": 234871805,
-        "Model": "Meina",
-        "steps": 35,
-        "prompt": "<lora:setsunaTokage_v10:0.6>, green hair, long hair, standing, (ribbed dress), zettai ryouiki, choker, (black eyes), looking at viewer, adjusting hair, hand in own hair, street, grin, sharp teeth, high ponytail, [Style of boku no hero academia]",
-        "sampler": "DPM++ SDE Karras",
-        "cfgScale": 7,
-        "Clip skip": "2",
-        "Hires upscale": "2",
-        "Hires upscaler": "4x-AnimeSharp",
-        "negativePrompt": "(worst quality, low quality, extra digits:1.3), easynegative,",
-        "Denoising strength": "0.4"
-      },
-      "username": "Cooler_Rider"
+<details>
+  <summary>Click to Expand</summary>
+
+  ```json
+  {
+    "items": [
+      {
+        "id": 469632,
+        "url": "https://imagecache.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/cc5caabb-e05f-4976-ff3c-7058598c4e00/width=1024/cc5caabb-e05f-4976-ff3c-7058598c4e00.jpeg",
+        "hash": "UKHU@6H?_ND*_3M{t84o^+%MD%xuXSxasAt7",
+        "width": 1024,
+        "height": 1536,
+        "nsfw": false,
+        "createdAt": "2023-04-11T15:33:12.500Z",
+        "postId": 138779,
+        "stats": {
+          "cryCount": 0,
+          "laughCount": 0,
+          "likeCount": 0,
+          "dislikeCount": 0,
+          "heartCount": 0,
+          "commentCount": 0
+        },
+        "meta": {
+          "Size": "512x768",
+          "seed": 234871805,
+          "Model": "Meina",
+          "steps": 35,
+          "prompt": "<lora:setsunaTokage_v10:0.6>, green hair, long hair, standing, (ribbed dress), zettai ryouiki, choker, (black eyes), looking at viewer, adjusting hair, hand in own hair, street, grin, sharp teeth, high ponytail, [Style of boku no hero academia]",
+          "sampler": "DPM++ SDE Karras",
+          "cfgScale": 7,
+          "Clip skip": "2",
+          "Hires upscale": "2",
+          "Hires upscaler": "4x-AnimeSharp",
+          "negativePrompt": "(worst quality, low quality, extra digits:1.3), easynegative,",
+          "Denoising strength": "0.4"
+        },
+        "username": "Cooler_Rider"
+      }
+    ],
+    "metadata": {
+      "totalItems": 181278,
+      "currentPage": 1,
+      "pageSize": 1,
+      "totalPages": 181278,
+      "nextPage": "http://civitai.com/api/v1/images?limit=1&sort=Newest&nsfw=false&page=2"
     }
-  ],
-  "metadata": {
-    "totalItems": 181278,
-    "currentPage": 1,
-    "pageSize": 1,
-    "totalPages": 181278,
-    "nextPage": "http://civitai.com/api/v1/images?limit=1&sort=Newest&nsfw=false&page=2"
   }
-}
-```
+  ```
+</details>
 
 ### GET /api/v1/models
 
