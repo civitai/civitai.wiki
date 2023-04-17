@@ -231,7 +231,8 @@ This would yield the following response:
 | description | string | The description of the model (HTML) |
 | type | enum `(Checkpoint, TextualInversion, Hypernetwork, AestheticGradient, LORA, Controlnet, Poses)` | The model type |
 | nsfw | boolean | Whether the model is NSFW or not |
-| tags| string[] | The tags associated with the model |
+| tags | string[] | The tags associated with the model |
+| mode | enum `(Archived, TakenDown)` \| null | The mode in which the model is currently on. If `Archived`, files field will be empty. If `TakenDown`, images field will be empty |
 | creator.username | string | The name of the creator |
 | creator.image | string \| null | The url of the creators avatar |
 | modelVersions.id | number | The identifier for the model version |
@@ -402,6 +403,7 @@ This would yield the following response:
 | type | enum `(Checkpoint, TextualInversion, Hypernetwork, AestheticGradient, LORA, Controlnet, Poses)` | The model type |
 | nsfw | boolean | Whether the model is NSFW or not |
 | tags| string[] | The tags associated with the model |
+| mode | enum `(Archived, TakenDown)` \| null | The mode in which the model is currently on. If `Archived`, files field will be empty. If `TakenDown`, images field will be empty |
 | creator.username | string | The name of the creator |
 | creator.image | string \| null | The url of the creators avatar |
 | modelVersions.id | number | The identifier for the model version |
@@ -529,6 +531,7 @@ This would yield the following response:
 | model.type | enum `(Checkpoint, TextualInversion, Hypernetwork, AestheticGradient, LORA, Controlnet, Poses)` | The model type |
 | model.nsfw | boolean | Whether the model is NSFW or not |
 | model.poi | boolean | Whether the model is of a person of interest or not |
+| model.mode | enum `(Archived, TakenDown)` \| null | The mode in which the model is currently on. If `Archived`, files field will be empty. If `TakenDown`, images field will be empty |
 | modelId | number | The identifier for the model |
 | createdAt | Date | The date in which the version was created |
 | downloadUrl | string | The download url to get the model file for this specific version |
