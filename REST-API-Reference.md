@@ -235,6 +235,11 @@ This would yield the following response:
 | mode | enum `(Archived, TakenDown)` \| null | The mode in which the model is currently on. If `Archived`, files field will be empty. If `TakenDown`, images field will be empty |
 | creator.username | string | The name of the creator |
 | creator.image | string \| null | The url of the creators avatar |
+| stats.downloadCount | number | The number of downloads the model has |
+| stats.favoriteCount | number | The number of favorites the model has |
+| stats.commentCount | number | The number of comments the model has |
+| stats.ratingCount | number | The number of ratings the model has |
+| stats.rating | number | The average rating of the model |
 | modelVersions.id | number | The identifier for the model version |
 | modelVersions.name | string | The name of the model version |
 | modelVersions.description| string | The description of the model version (usually a changelog) |
@@ -253,6 +258,9 @@ This would yield the following response:
 | modelVersions.images.height | number | The original height of the image |
 | modelVersions.images.hash | string | The [blurhash](https://blurha.sh/) of the image |
 | modelVersions.images.meta | object \| null | The generation params of the image |
+| modelVersions.stats.downloadCount | number | The number of downloads the model has |
+| modelVersions.stats.ratingCount | number | The number of ratings the model has |
+| modelVersions.stats.rating | number | The average rating of the model |
 | metadata.totalItems | string | The total number of items available |
 | metadata.currentPage | string | The the current page you are at |
 | metadata.pageSize | string | The the size of the batch |
@@ -541,6 +549,9 @@ This would yield the following response:
 | files.pickleScanResult | string | Status of the pickle scan ('Pending', 'Success', 'Danger', 'Error') |
 | files.virusScanResult | string | Status of the virus scan ('Pending', 'Success', 'Danger', 'Error') |
 | files.scannedAt | Date \| null | The date in which the file was scanned |
+| stats.downloadCount | number | The number of downloads the model has |
+| stats.ratingCount | number | The number of ratings the model has |
+| stats.rating | number | The average rating of the model |
 | images.url | string | The url for the image |
 | images.nsfw | string | Whether or not the image is NSFW (note: if the model is NSFW, treat all images on the model as NSFW) |
 | images.width | number | The original width of the image |
