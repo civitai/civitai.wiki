@@ -107,7 +107,7 @@ This would yield the following response:
 | modelId `(OPTIONAL)` | number | The ID of a model to get images from (model gallery) |
 | modelVersionId `(OPTIONAL)` | number | The ID of a model version to get images from (model gallery filtered to version) |
 | username `(OPTIONAL)` | string | Filter to images from a specific user |
-| nsfw `(OPTIONAL)` | boolean | Filter to images that contain mature content flags or not (undefined returns both) |
+| nsfw `(OPTIONAL)` | boolean | enum `(None, Soft, Mature, X)` | Filter to images that contain mature content flags or not (undefined returns all) |
 | sort `(OPTIONAL)` | enum `(Most Reactions, Most Comments, Newest)` | The order in which you wish to sort the results |
 | period `(OPTIONAL)`| enum `(AllTime, Year, Month, Week, Day)` | The time frame in which the images will be sorted |
 | page `(OPTIONAL)` | number | The page from which to start fetching creators |
@@ -122,6 +122,7 @@ This would yield the following response:
 | width | number | The width of the image |
 | height | number | The height of the image |
 | nsfw | boolean | If the image has any mature content labels |
+| nsfwLevel | enum `'None' | 'Soft' | 'Mature' | 'X'` | The NSFW level of the image |
 | createdAt | date | The date the image was posted |
 | postId | number | The ID of the post the image belongs to |
 | stats.cryCount | number | The number of cry reactions |
@@ -161,6 +162,7 @@ This would yield the following response:
         "width": 1024,
         "height": 1536,
         "nsfw": false,
+        "nsfwLevel": "None",
         "createdAt": "2023-04-11T15:33:12.500Z",
         "postId": 138779,
         "stats": {
