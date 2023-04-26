@@ -122,7 +122,7 @@ This would yield the following response:
 | width | number | The width of the image |
 | height | number | The height of the image |
 | nsfw | boolean | If the image has any mature content labels |
-| nsfwLevel | enum `'None' | 'Soft' | 'Mature' | 'X'` | The NSFW level of the image |
+| nsfwLevel | enum `(None, Soft, Mature, X)` | The NSFW level of the image |
 | createdAt | date | The date the image was posted |
 | postId | number | The ID of the post the image belongs to |
 | stats.cryCount | number | The number of cry reactions |
