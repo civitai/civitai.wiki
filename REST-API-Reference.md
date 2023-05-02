@@ -227,6 +227,7 @@ This would yield the following response:
 | allowDerivatives `(OPTIONAL)` | boolean | Filter to models that allow or don't allow creating derivatives |
 | allowDifferentLicenses `(OPTIONAL)` | boolean | Filter to models that allow or don't allow derivatives to have a different license |
 | allowCommercialUse `(OPTIONAL)` | enum `(None, Image, Rent, Sell)` | Filter to models based on their commercial permissions |
+| nsfw `(OPTIONAL)` | boolean | If false, will return safer images and hide models that don't have safe images  |
 
 #### Response Fields
 
