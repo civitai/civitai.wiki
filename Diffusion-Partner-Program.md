@@ -9,7 +9,7 @@ If you own or operate an image generation service and would be interested in bec
 **Note**: Things in this industry are moving fast and this process is likely to change/improve.
 
 ### For "On-Demand" Diffusion Partners
-1. You provide us with a specific URL to direct users to your service to load a specific model (ex `https://diffusion.run/?model={downloadUrl}`).
+1. You provide us with a specific URL to direct users to your service to load a specific model (eg. `https://diffusion.run/?model={downloadUrl}`, `https://diffusion.run/?modelVersionId={modelVersionId}`, `https://diffusion.run/?modelId={modelId}`).
 2. We list you as a Diffusion Partner on every model that you support (you have the ability to disable NSFW and specific people models).
 3. When a person selects your service from the run menu, we route them through our run endpoint and redirect them to the URL you provided.
 
