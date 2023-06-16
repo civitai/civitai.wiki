@@ -261,6 +261,7 @@ This would yield the following response:
 | modelVersions.files.metadata.fp | enum (`fp16`, `fp32`) \| undefined | The specified floating point for the file |
 | modelVersions.files.metadata.size | enum (`full`, `pruned`) \| undefined | The specified model size for the file |
 | modelVersions.files.metadata.format | enum (`SafeTensor`, `PickleTensor`, `Other`) \| undefined | The specified model format for the file |
+| modelVersions.images.id | string | The id for the image |
 | modelVersions.images.url | string | The url for the image |
 | modelVersions.images.nsfw | string | Whether or not the image is NSFW (note: if the model is NSFW, treat all images on the model as NSFW) |
 | modelVersions.images.width | number | The original width of the image |
