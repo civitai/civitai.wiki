@@ -132,12 +132,10 @@ This would yield the following response:
 | stats.commentCount | number | The number of comment reactions |
 | meta | object | The generation parameters parsed or input for the image |
 | username | string | The username of the creator |
-| metadata.totalItems | string | The total number of items available |
-| metadata.currentPage | string | The the current page you are at |
-| metadata.pageSize | string | The the size of the batch |
-| metadata.totalPages | string | The total number of pages |
+| metadata.nextCursor | number | The id of the first image in the next batch |
+| metadata.currentPage | number | The the current page you are at (if paging) |
+| metadata.pageSize | number | The the size of the batch (if paging) |
 | metadata.nextPage | string | The url to get the next batch of items |
-| metadata.prevPage | string | The url to get the previous batch of items |
 
 #### Example
 
@@ -191,15 +189,18 @@ This would yield the following response:
       }
     ],
     "metadata": {
-      "totalItems": 181278,
+      "nextCursor": 101,
       "currentPage": 1,
-      "pageSize": 1,
-      "totalPages": 181278,
-      "nextPage": "http://civitai.com/api/v1/images?limit=1&sort=Newest&nsfw=false&page=2"
+      "pageSize": 100,
+      "nextPage": "https://civitai.com/api/v1/images?page=2"
     }
   }
   ```
 </details>
+
+**Notes:**
+- On July 2, 2023 we switch from a paging system to a cursor based system due to the volume of data and requests for this endpoint.
+- Whether you use paging or cursors, you can use `metadata.nextPage` to get the next page of results
 
 ### GET /api/v1/models
 
