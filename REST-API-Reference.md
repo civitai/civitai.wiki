@@ -212,7 +212,7 @@ This would yield the following response:
 
 | Name | Type | Description |
 |---|---|---|
-| limit `(OPTIONAL)` | number | The number of results to be returned per page. This can be a number between 1 and 200. By default, each page will return 100 results |
+| limit `(OPTIONAL)` | number | The number of results to be returned per page. This can be a number between 1 and 100. By default, each page will return 100 results |
 | page `(OPTIONAL)` | number | The page from which to start fetching models |
 | query `(OPTIONAL)` | string | Search query to filter models by name |
 | tag `(OPTIONAL)` | string | Search query to filter models by tag |
