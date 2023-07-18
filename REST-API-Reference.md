@@ -2646,7 +2646,7 @@ This would yield the following response:
 
 #### Response Fields
 
-[Same as standard model-versions endpoint](#response-fields-3)
+[Same as standard model-versions endpoint](#response-fields-5)
 
 **Note:** We support the following hash algorithms: AutoV1, AutoV2, SHA256, CRC32, and Blake3
 
