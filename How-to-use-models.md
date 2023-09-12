@@ -55,13 +55,13 @@ How you use the various types of assets available on the site depends on the too
 
 ### LoCon
 
-0. Ensure that you've installed the [LoCon Extension](https://github.com/KohakuBlueleaf/a1111-sd-webui-locon)
+0. Ensure that you're utilizing the latest version of Automatic1111 or that you've installed the [LoCon Extension](https://github.com/KohakuBlueleaf/a1111-sd-webui-locon)
 1. Download the LoCon
-1. Place the file inside the `models/lora` folder
+1. Place the file inside the `models/LyCORIS` folder
 1. Click on the `show extra networks` button under the `Generate` button (purple icon)
-1. Go to the `Lora` tab and refresh if needed
+1. Go to the `LyCORIS` tab and refresh if needed
 1. Click on the one you want to apply, it will be added in the prompt
-1. **Make sure to adjust the weight**, by default it's `:1` which is usually to high
+1. **Make sure to adjust the weight**, by default it's `:1` which is usually too high
 
 ### Wildcards
 
@@ -69,6 +69,12 @@ How you use the various types of assets available on the site depends on the too
 1. Download the Wildcards archive
 1. Extract the archive into `extensions/stable-diffusion-webui-wildcards/wildcards`
 1. Use one or many of the wildcard words in your prompt to trigger the word replacement on generation (ex. `__hair-style__`)
+
+### Motion Module
+
+0. Ensure that you've installed the [AnimateDiff Extension](https://github.com/continue-revolution/sd-webui-animatediff)
+1. Download the Motion Module
+1. Place the file inside the `extensions/sd-webui-animatediff/model/` folder
 
 ## [Cmdr2's Stable Diffusion UI v2](https://stable-diffusion-ui.github.io/)
 > 🙏 *Thanks [JeLuF](https://github.com/JeLuF) for providing these directions*
