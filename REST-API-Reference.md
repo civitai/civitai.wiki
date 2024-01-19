@@ -6,6 +6,8 @@ This article describes how to use the Civitai REST API. We are going to be descr
 
 ## Civitai API v1
 
+- [Authorization](#authorization)
+
 ### Creators
  - [GET /api/v1/creators](#get-apiv1creators)
 
@@ -24,6 +26,24 @@ This article describes how to use the Civitai REST API. We are going to be descr
 
 ### Tags
  - [GET /api/v1/tags](#get-apiv1tags)
+
+## Authorization
+To make authorized requests as a user you must use an API Key. You can generate an API Key from your [User Account Settings](https://civitai.com/user/account).
+
+Once you have an API Key you can authenticate with either an Authorization Header or Query String.
+
+### Authorization Header
+```
+GET https://civitai.com/api/v1/models
+Content-Type: application/json
+Authorization: Bearer {api_key}
+```
+
+### Query String
+```
+GET https://civitai.com/api/v1/models?token={api_key}
+Content-Type: application/json
+```
 
 ### GET /api/v1/creators
 
