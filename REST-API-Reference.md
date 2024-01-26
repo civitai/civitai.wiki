@@ -304,6 +304,11 @@ This would yield the following response:
 wget https://civitai.com/api/download/models/{modelVersionId} --content-disposition
 ```
 
+If the creator of the asset that you are trying to download requires authentication, then you will need an API Key to download it:
+```
+wget https://civitai.com/api/download/models/{modelVersionId}?token={api_key} --content-disposition
+```
+
 #### Example
 
 The following example shows a request to get the first 3 `TextualInversion` models from our database:
