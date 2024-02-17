@@ -22,11 +22,29 @@ If you own or operate an image generation service and would be interested in bec
 #### Supported Models Endpoint (For "Limited Model" Diffusion Partners)
 As a "Limited Model" partner you can use this endpoint at any time to update which models you're listed for on the site.
 
+**Replace supported models**
 `POST https://civitai.com/api/v1/partners/supported-models?token={sharedSecret}`
 ```
 [{
   "modelVersionId": 1144,
   "runUrl": "https://diffusion.run/?yourSpecialParamsOrID"
+}]
+```
+
+**Add supported models**
+`PUT https://civitai.com/api/v1/partners/supported-models?token={sharedSecret}`
+```
+[{
+  "modelVersionId": 1144,
+  "runUrl": "https://diffusion.run/?yourSpecialParamsOrID"
+}]
+```
+
+**Remove supported models**
+`DELETE https://civitai.com/api/v1/partners/supported-models?token={sharedSecret}`
+```
+[{
+  "modelVersionId": 1144
 }]
 ```
 
