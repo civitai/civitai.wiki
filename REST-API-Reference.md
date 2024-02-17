@@ -28,11 +28,19 @@ This article describes how to use the Civitai REST API. We are going to be descr
  - [GET /api/v1/tags](#get-apiv1tags)
 
 ## Authorization
+
 To make authorized requests as a user you must use an API Key. You can generate an API Key from your [User Account Settings](https://civitai.com/user/account).
 
 Once you have an API Key you can authenticate with either an Authorization Header or Query String.
 
+Creators can require that people be logged in to download their resources. That is an option we provide but not something we require – it's entirely up to the resource owner.
+
+Please see [the Guide to Downloading via API](https://education.civitai.com/civitais-guide-to-downloading-via-api/) for more details and open an issue if you are still having trouble downloading.
+
 ### Authorization Header
+
+You can pass the API token as a Bearer token using the `Authorization` header:
+
 ```
 GET https://civitai.com/api/v1/models
 Content-Type: application/json
@@ -40,10 +48,15 @@ Authorization: Bearer {api_key}
 ```
 
 ### Query String
+
+You can pass the API token as a query parameter using the `?token=` parameter:
+
 ```
 GET https://civitai.com/api/v1/models?token={api_key}
 Content-Type: application/json
 ```
+
+This method may be easier in some notebooks and scripts.
 
 ### GET /api/v1/creators
 
