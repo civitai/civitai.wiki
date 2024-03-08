@@ -8,7 +8,7 @@ Here's the basic idea.
 `urn:air:{ecosystem}:{type}:{source}:{id}@{version?}:{layer?}.?{format?}`
 - `urn`: Uniform Resource Name
 - `air`: Artificial Intelligence Resource (or maybe `arn` AI Resource Name)
-- `{ecosystem}`: Type of the ecosystem (`sd1`, `sd2`)
+- `{ecosystem}`: Type of the ecosystem (`sd1`, `sd2`, `sdxl`)
 - `{type}`: Type of the resource (`model`, `lora`, `embedding`, `hypernet`)
 - `{source}`: Supported network source
 - `{id}`: Id of the resource from the source
@@ -18,6 +18,7 @@ Here's the basic idea.
 ## Examples
 `urn:air:sd1:model:civitai:2421@43533`
 `urn:air:sd2:model:civitai:2421@43533`
+`urn:air:sdxl:lora:civitai:328553@368189`
 `urn:air:dalle:model:openai:dalle@2`
 `urn:air:gpt:model:openai:gpt@4`
 `urn:air:model:huggingface:stabilityai/sdxl-vae`
