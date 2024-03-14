@@ -253,7 +253,7 @@ This would yield the following response:
 | types `(OPTIONAL)` | enum[] `(Checkpoint, TextualInversion, Hypernetwork, AestheticGradient, LORA, Controlnet, Poses)` | The type of model you want to filter with. If none is specified, it will return all types |
 | sort `(OPTIONAL)` | enum `(Highest Rated, Most Downloaded, Newest)` | The order in which you wish to sort the results |
 | period `(OPTIONAL)`| enum `(AllTime, Year, Month, Week, Day)` | The time frame in which the models will be sorted |
-| rating `(OPTIONAL)` | number | The rating you wish to filter the models with. If none is specified, it will return models with any rating |
+| rating `(OPTIONAL)` (Deprecated) | number | The rating you wish to filter the models with. If none is specified, it will return models with any rating |
 | favorites `(OPTIONAL)` `(AUTHED)` | boolean | Filter to favorites of the authenticated user (this requires an API token or session cookie) |
 | hidden `(OPTIONAL)` `(AUTHED)` | boolean | Filter to hidden models of the authenticated user (this requires an API token or session cookie) |
 | primaryFileOnly `(OPTIONAL)` | boolean | Only include the primary file for each model (This will use your preferred format options if you use an API token or session cookie) |
@@ -262,6 +262,7 @@ This would yield the following response:
 | allowDifferentLicenses `(OPTIONAL)` | boolean | Filter to models that allow or don't allow derivatives to have a different license |
 | allowCommercialUse `(OPTIONAL)` | enum `(None, Image, Rent, Sell)` | Filter to models based on their commercial permissions |
 | nsfw `(OPTIONAL)` | boolean | If false, will return safer images and hide models that don't have safe images  |
+| supportsGeneration `(OPTIONAL)` | boolean | If true, will return models that support generation |
 
 #### Response Fields
 
