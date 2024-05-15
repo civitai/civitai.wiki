@@ -26,8 +26,8 @@ It brings the user to a Civitai page with pre-made values for creating a media p
 | mediaUrl | string* | URL | Absolute URL of the media to post |
 | title | string | | Title to use for the post |
 | description | string | | Text to use in the description of the post |
-| tags | string | Comma-separated,<br>Max of 5 | Tags to apply to the post |
-| detailsUrl | string | URL | URL we should call to get additional parameters for the media (JSON).<br>They can include parameters specific to your service so that people can have a better idea of how the media was made.<br>Only for approved domains - contact us to be added. |
+| tags | string | Comma-separated,<br/>Max of 5 | Tags to apply to the post |
+| detailsUrl | string | URL | URL we should call to get additional parameters for the media (JSON).<br/>They can include parameters specific to your service so that people can have a better idea of how the media was made.<br/>Only for approved domains - contact us to be added. |
 
 ### Details URL Structure
 
@@ -38,7 +38,7 @@ It brings the user to a Civitai page with pre-made values for creating a media p
 | source.homepage | string | URL | Your service's home URL |
 | createUrl | string | URL | Link back to the URL used to create the media |
 | referenceUrl | string | URL | URL to link back to the source of the media |
-| details | object | Max 10 params | Key-value object for custom parameters specific to your service.<br> |
+| details | object | Max 10 params | Key-value object for custom parameters specific to your service.<br/> |
 | details.[key: string] | string \| number \| boolean | | Key-value pair |
 
 ### Example Request URL
