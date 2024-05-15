@@ -7,12 +7,4 @@ After seeing a gap around sharing the custom models that were being made by the 
 - An indexed and visual browsing experience of all the models available
 - An API that can be used by SD tools to tap into the growing library of models, embeds, aesthetic gradients, and hyper networks available
 
-We hope you'll appreciate what we've put together and we look forward to hearing what you think of the tool ❤️ 
-
-## Our Core Team
-
-- [Justin Maier](https://github.com/JustMaier) - Project Lead, full-stack dev
-- [Briant Diehl](https://github.com/bkdiehl) - Full-stack dev
-- [Manuel Urenah](https://github.com/manuelurenah) - Full-stack dev
-- [Max Hulker](https://github.com/maxhulker) - Community manager
-- [Koen Bekkenutte](https://github.com/koenbeuk) - Dev-ops
+We hope you'll appreciate what we've put together and we look forward to hearing what you think of the tool ❤️
