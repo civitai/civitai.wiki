@@ -1,7 +1,8 @@
 # Post Intent System
+*[Twitter style Web Intents](https://developer.twitter.com/en/docs/twitter-for-websites/tweet-button/guides/web-intent) but for Civitai*
 
 ### What it Does
-Brings the user to a Civitai page with pre-made values for creating a media post. You can additional setup an endpoint that will allow us to pull additional metadata about how the media was created so that we can present those details along-side the media making it easier for other people to jump into your app and make something similar.
+It brings the user to a Civitai page with pre-made values for creating a media post. You can additional setup an endpoint that will allow us to pull additional metadata about how the media was created so that we can present those details along-side the media making it easier for other people to jump into your app and make something similar.
 
 ### Base URL
 `https://civitai.com/intent/post`
