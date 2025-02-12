@@ -1686,7 +1686,7 @@ curl https://civitai.com/api/v1/models/1102 \
 
 This would yield the following response:
 <details>
-  <summary>Click to expand</summary
+  <summary>Click to expand</summary>
 
   ```json
   {
