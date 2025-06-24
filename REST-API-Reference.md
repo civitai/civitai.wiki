@@ -158,6 +158,8 @@ This would yield the following response:
 | nsfwLevel | enum `(None, Soft, Mature, X)` | The NSFW level of the image |
 | createdAt | date | The date the image was posted |
 | postId | number | The ID of the post the image belongs to |
+| postId | number | The ID of the post the image belongs to |
+| modelVersionIds | number[] | The IDs of the model version resources we could identify in this image |
 | stats.cryCount | number | The number of cry reactions |
 | stats.laughCount | number | The number of laugh reactions |
 | stats.likeCount | number | The number of like reactions |
