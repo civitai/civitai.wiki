@@ -265,6 +265,10 @@ This would yield the following response:
 | allowCommercialUse `(OPTIONAL)` | enum `(None, Image, Rent, Sell)` | Filter to models based on their commercial permissions |
 | nsfw `(OPTIONAL)` | boolean | If false, will return safer images and hide models that don't have safe images  |
 | supportsGeneration `(OPTIONAL)` | boolean | If true, will return models that support generation |
+| ids `(OPTIONAL)` | number[] | If provided will only return the provided ids. Ignored if a query is provided. |
+| baseModels `(OPTIONAL)` | string[] | If provided will only return models of the provided base model types. |
+
+
 
 #### Response Fields
 
