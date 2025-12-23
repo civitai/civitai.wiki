@@ -262,7 +262,7 @@ This would yield the following response:
 | allowNoCredit `(OPTIONAL)` | boolean | Filter to models that require or don't require crediting the creator |
 | allowDerivatives `(OPTIONAL)` | boolean | Filter to models that allow or don't allow creating derivatives |
 | allowDifferentLicenses `(OPTIONAL)` | boolean | Filter to models that allow or don't allow derivatives to have a different license |
-| allowCommercialUse `(OPTIONAL)` | enum `(None, Image, Rent, Sell)` | Filter to models based on their commercial permissions |
+| allowCommercialUse `(OPTIONAL)` | enum[] `(None, Image, Rent, RentCivit, Sell)` | Filter to models based on their commercial permissions |
 | nsfw `(OPTIONAL)` | boolean | If false, will return safer images and hide models that don't have safe images  |
 | supportsGeneration `(OPTIONAL)` | boolean | If true, will return models that support generation |
 | ids `(OPTIONAL)` | number[] | If provided will only return the provided ids. Ignored if a query is provided. |
