@@ -136,14 +136,21 @@ This would yield the following response:
 | Name | Type | Description |
 |---|---|---|
 | limit `(OPTIONAL)` | number | The number of results to be returned per page. This can be a number between 0 and 200. By default, each page will return 100 results. |
+| page `(OPTIONAL)` | number | The page from which to start fetching images |
+| cursor `(OPTIONAL)` | string | The cursor returned by `metadata.nextCursor` from the previous page. Preferred over `page` for paging beyond 1000 results. Cannot be combined with `page`. |
 | postId `(OPTIONAL)` | number | The ID of a post to get images from |
 | modelId `(OPTIONAL)` | number | The ID of a model to get images from (model gallery) |
 | modelVersionId `(OPTIONAL)` | number | The ID of a model version to get images from (model gallery filtered to version) |
-| username `(OPTIONAL)` | string | Filter to images from a specific user |
+| imageId `(OPTIONAL)` | number | The ID of a specific image to fetch |
+| username `(OPTIONAL)` | string | Filter to images from a specific user (by username) |
+| userId `(OPTIONAL)` | number | Filter to images from a specific user (by user id) |
+| tags `(OPTIONAL)` | number\[\] | Comma-delimited list of tag IDs to filter by |
+| type `(OPTIONAL)` | enum `(image, video, audio)` | Filter to a specific media type |
+| baseModels `(OPTIONAL)` | string\[\] | Comma-delimited list of base model names to filter by |
 | nsfw `(OPTIONAL)` | boolean \| enum `(None, Soft, Mature, X)` | Filter to images that contain mature content flags or not (undefined returns all) |
-| sort `(OPTIONAL)` | enum `(Most Reactions, Most Comments, Newest)` | The order in which you wish to sort the results |
-| period `(OPTIONAL)`| enum `(AllTime, Year, Month, Week, Day)` | The time frame in which the images will be sorted |
-| page `(OPTIONAL)` | number | The page from which to start fetching creators |
+| withMeta `(OPTIONAL)` | boolean | When true, only return images that have generation metadata |
+| sort `(OPTIONAL)` | enum `(Most Reactions, Most Comments, Most Collected, Newest, Oldest)` | The order in which you wish to sort the results |
+| period `(OPTIONAL)` | enum `(AllTime, Year, Month, Week, Day)` | The time frame in which the images will be sorted |
 
 #### Response Fields
 
