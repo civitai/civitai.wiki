@@ -157,22 +157,25 @@ This would yield the following response:
 | Name | Type | Description |
 |---|---|---|
 | id | number | The id of the image |
-| url | string | The url of the image at it's source resolution |
+| url | string | The url of the image at its source resolution |
 | hash | string | The blurhash of the image |
 | width | number | The width of the image |
 | height | number | The height of the image |
+| type | enum `(image, video, audio)` | The media type of the asset |
 | nsfw | boolean | If the image has any mature content labels |
-| nsfwLevel | enum `(None, Soft, Mature, X)` | The NSFW level of the image |
+| nsfwLevel | enum `(None, Soft, Mature, X)` | The coarse NSFW label of the image |
+| browsingLevel | number | Bitwise NSFW flag of the image: `1` = PG, `2` = PG-13, `4` = R, `8` = X, `16` = XXX. |
 | createdAt | date | The date the image was posted |
 | postId | number | The ID of the post the image belongs to |
-| postId | number | The ID of the post the image belongs to |
+| baseModel | string \| null | The base model identified for the image (e.g. `SDXL 1.0`, `Illustrious`), or `null` if not detected. |
 | modelVersionIds | number[] | The IDs of the model version resources we could identify in this image |
 | stats.cryCount | number | The number of cry reactions |
 | stats.laughCount | number | The number of laugh reactions |
 | stats.likeCount | number | The number of like reactions |
+| stats.dislikeCount | number | The number of dislike reactions |
 | stats.heartCount | number | The number of heart reactions |
 | stats.commentCount | number | The number of comment reactions |
-| meta | object | The generation parameters parsed or input for the image |
+| meta | object \| null | The generation parameters parsed or input for the image, or `null` if no metadata is present. |
 | username | string | The username of the creator |
 | metadata.nextCursor | number | The id of the first image in the next batch |
 | metadata.currentPage | number | The the current page you are at (if paging) |
