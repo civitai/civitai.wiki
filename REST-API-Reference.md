@@ -236,6 +236,7 @@ This would yield the following response:
 **Notes:**
 - On July 2, 2023 we switch from a paging system to a cursor based system due to the volume of data and requests for this endpoint.
 - Whether you use paging or cursors, you can use `metadata.nextPage` to get the next page of results
+- When filtering a model gallery and sorting by `Most Reactions`, `Most Comments`, or `Most Collected`, also pass a specific `modelVersionId`. If only `modelId` is provided, those sort options currently fall back to newest ordering due to a performance constraint on model-only galleries.
 
 ### GET /api/v1/models
 
